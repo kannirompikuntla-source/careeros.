@@ -1,0 +1,13 @@
+{
+  "routes": [
+    { "path": "/", "title": "Discover — Career Clarity" },
+    { "path": "/discover", "title": "Discover — Career Clarity" },
+    { "path": "/roadmap", "title": "Roadmap — Milestone Timeline" },
+    { "path": "/learn", "title": "Learn & Upskill" },
+    { "path": "/build", "title": "Build & Showcase" },
+    { "path": "/opportunities", "title": "Opportunities Radar" },
+    { "path": "/identity", "title": "Professional Identity" },
+    { "path": "/jobs", "title": "Internships & Jobs" },
+    { "path": "/agent", "title": "AI Career Agent" }
+  ]
+}
